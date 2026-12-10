@@ -31,7 +31,7 @@ or
 - Menus, dialogs and overlapping interface panels block accidental hover previews.
 - Local settings with browser fallback; no metadata sent externally.
 
-## Installation
+## Manual Installation
 
 1. Download and extract the ZIP.
 2. Place `ComfyPeek` in `ComfyUI/custom_nodes/` so that `ComfyPeek/__init__.py` is directly inside the extension folder.
@@ -68,21 +68,3 @@ Settings are written to `settings.json` in the extension directory, with browser
 ## Compatibility and privacy
 
 ComfyPeek handles exposed DOM previews and supported canvas image bounds. Some third-party node preview implementations may not trigger. Prompt information requires supported embedded PNG metadata. No metadata is sent externally.
-
-## Release notes
-
-**1.5** — Prevents previews through overlapping panels, menus and dialogs. Visible modal dialogs suspend canvas hover.
-
-**1.4** — Master power button, disabled settings appearance, centered help icon, return from metadata to preview.
-
-**1.3** — On-demand metadata mode, temporary bypass shortcut, grouped settings and context-menu protection.
-
-**1.2** — Image-only hit testing, pan sensitivity, metadata, file-backed settings and dedicated help screen.
-
-**1.1** — Zoom activation fixes, right-click reset, panning optimization and background dimming.
-
-**1.0** — First ComfyPeek release: hover, zoom, auto pan, flip, rotate, save and open.
-
-## Website
-
-The animated project website is in `docs/index.html`. Enable GitHub Pages from the `main` branch, `/docs` folder, to publish it.
