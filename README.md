@@ -8,10 +8,12 @@ Instant image previews, zoom, pan and image information for ComfyUI. Inspired by
 
 ## Download
 
+inside ComfyUI/custom_nodes
+
 ```bash
-cd ComfyUI/custom_nodes
 git clone https://github.com/Dead-Pianist/ComfyPeek.git
 ```
+
 or
 
 [Download ComfyPeek 1.5](docs/ComfyPeek-1.5.zip)
