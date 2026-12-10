@@ -18,6 +18,9 @@ or
 
 [Download ComfyPeek 1.5](docs/ComfyPeek-1.5.zip)
 
+
+<img width="1919" height="901" alt="image" src="https://github.com/user-attachments/assets/9f34df9b-7c61-4e68-8fce-6b2e5bb1b4cc" />
+
 ## Features
 
 - Instant hover previews over images only; node controls remain accessible.
