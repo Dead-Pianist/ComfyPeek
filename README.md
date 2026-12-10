@@ -41,7 +41,7 @@ or
 3. Restart ComfyUI and hard-refresh the browser (`Ctrl+F5`).
 4. Hover over an image. Use the cursor-and-square button to open settings.
 
-No additional dependencies are required. Remove previous ImagusHoverPreview installations to avoid conflicts. When updating, retain `settings.json`.
+No additional dependencies are required. When updating, retain `settings.json`.
 
 ## Controls
 
