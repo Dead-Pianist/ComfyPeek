@@ -21,6 +21,13 @@ or
 
 <img width="1919" height="901" alt="image" src="https://github.com/user-attachments/assets/9f34df9b-7c61-4e68-8fce-6b2e5bb1b4cc" />
 
+If you are using Imagus then add this in Grants:
+
+```bash
+!:127.0.0.1:8188/
+!:localhost:8188/
+```
+
 ## Features
 
 - Instant hover previews over images only; node controls remain accessible.
