@@ -21,7 +21,7 @@ or
 
 <img width="1919" height="901" alt="image" src="https://github.com/user-attachments/assets/9f34df9b-7c61-4e68-8fce-6b2e5bb1b4cc" />
 
-If you are using Imagus then add this in Grants:
+If you are using Imagus and it shows another image over the ComfyPeek then add this in Imagus Grants to exclude ComfyUi:
 
 ```bash
 !:127.0.0.1:8188/
